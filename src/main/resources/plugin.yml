@@ -1,0 +1,15 @@
+name: InfinityAuth
+version: 1.0.0
+main: com.infinityside.auth.InfinityAuth
+api-version: '1.21'
+author: INFINITY SIDE
+description: نظام تسجيل الدخول والتسجيل الاحترافي الخاص بسيرفر INFINITY SIDE
+commands:
+  login:
+    description: تسجيل الدخول إلى حسابك
+    aliases: [l]
+    usage: /login <password>
+  register:
+    description: إنشاء حساب جديد
+    aliases: [reg]
+    usage: /register <password> <confirmPassword>

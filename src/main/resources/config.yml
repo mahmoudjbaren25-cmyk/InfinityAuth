@@ -1,0 +1,26 @@
+settings:
+  server-name: "INFINITY SIDE"
+  max-login-attempts: 5
+  lockout-minutes: 10
+  auth-timeout-seconds: 60
+
+database:
+  type: "sqlite"
+  file: "accounts.db"
+
+discord:
+  webhook-url: "YOUR_DISCORD_WEBHOOK_URL_HERE"
+  log-register: true
+  log-login-success: true
+  log-login-fail: true
+  log-brute-force: true
+
+messages:
+  welcome: "&a&l[INFINITY SIDE] &fأهلاً بك مجدداً، تم التحقق من هويتك بنجاح!"
+  registered: "&a&l[INFINITY SIDE] &fتم إنشاء حسابك وحمايته بنجاح!"
+  wrong-password: "&cكلمة المرور غير صحيحة! المحاولات المتبقية: {left}"
+  locked-out: "&cتم حظر محاولات الدخول مؤقتاً بسبب تكرار الأخطاء."
+  already-registered: "&cلديك حساب مسجل بالفعل! استخدم /login <كلمة المرور>"
+  not-registered: "&cليس لديك حساب مسجل! استخدم /register <كلمة المرور> <تأكيد>"
+  password-mismatch: "&cكلمتا المرور غير متطابقتين!"
+  already-logged-in: "&aأنت مسجل دخول بالفعل!"
